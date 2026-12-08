@@ -4,7 +4,7 @@
 
 A decentralized voice + text chat platform — an open-source, self-hostable, federated alternative to Discord or TeamSpeak. Communities run their own **hubs** (a single Rust binary + PostgreSQL) that federate with each other. Identity is an Ed25519 keypair that belongs to you — no accounts, no e-mail, no company in the middle. DMs are end-to-end encrypted; hubs only ever relay ciphertext.
 
-![A Wavvon community: unified text + voice channels, voice participants in the sidebar, live member presence](https://raw.githubusercontent.com/Wavvon/Wavvon-docs/main/assets/screenshot-channel.png)
+![A tour of Wavvon: live chat with reactions and events, joining a voice room, switching between hubs, and restyling the whole app in the theme editor](https://raw.githubusercontent.com/Wavvon/Wavvon-docs/main/assets/tour.gif)
 
 ## Get started
 
